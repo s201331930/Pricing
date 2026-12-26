@@ -17,4 +17,6 @@ for k in 1d 1h 5m; do python -m tasi.clean $k; done
 ```bash
 python -m pytest -q
 ```
+Weekly 1-minute archive (kept out of Git while this repository is public): `python -m tasi.record`
+
 Yahoo's intraday history is a rolling window, so a later download will not reproduce the hourly and 5-minute results exactly.

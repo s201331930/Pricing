@@ -62,3 +62,6 @@ Positive but failing any => PAPER-TRADE ONLY. Otherwise REJECT.
     loss-making benchmarks, which made it nearly unpassable.
   - Volume-fault rule: a session with median relative volume < 0.2 is faulty. None exists in the test period.
   - Maximum verdict is PAPER-TRADE, whatever the result, until live auction fills are compared with Yahoo's open.
+- v5 (2026-12-26, after the verdict): 1-minute bars are archived weekly by src/tasi/record.py for a future scalping study.
+  Sessions after 2026-12-24 are sealed: only coverage may be looked at until at least 120 of them exist and new hypotheses
+  and rules are committed. Vendor data is never committed while this repository is public.
