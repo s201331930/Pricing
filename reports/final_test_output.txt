@@ -1,0 +1,25 @@
+                            case  monthly  ci_lo  ci_hi  sharpe  maxdd  total  months_ge2    bps   hit  expo
+                       zero cost     0.85  -0.31   1.98    0.95  17.98  35.45       33.33   8.31 48.30 50.04
+                       half tick    -0.06  -1.21   1.00   -0.09  24.72  -4.69       30.77  -0.61 47.04 50.05
+                        one tick    -0.96  -2.12   0.04   -1.13  40.49 -32.95       25.64  -9.51 45.01 50.06
+                            GATE    -0.36  -1.36   0.53   -0.50  25.78 -14.76       23.08  -4.24 45.92 42.63
+               GATE +10bps entry    -1.27  -2.32  -0.39   -1.64  44.70 -40.42       17.95 -14.22 43.59 45.04
+               GATE +15bps entry    -1.76  -2.83  -0.89   -2.21  53.07 -50.89       12.82 -19.20 42.03 46.13
+            universe open->close    -1.67  -3.12  -0.55   -1.62  54.18 -50.17       17.95    NaN   NaN   NaN
+universe buy&hold (close->close)    -0.52  -2.28   0.97   -0.42  40.71 -22.04       30.77    NaN   NaN   NaN
+
+orders 1975 trades 1975 sessions 788 traded days 395
+DSR gate (N=153, var 1/T): 0.000 | charter v1 formula (N=43): 0.000
+gross bps/trade 8.3 | random same days 1.0 p=0.0359 | random any day -8.5 p=0.0010
+concentration of net profit: top stock -0.30, top month -0.48
+
+mean monthly % by year
+       zero cost  half tick  one tick  GATE  GATE +10bps entry  GATE +15bps entry
+ts                                                                              
+2023       3.01       1.50      0.01  0.76              -0.33              -0.87
+2024       1.69       0.51     -0.65  0.27              -0.75              -1.28
+2025      -0.74      -1.57     -2.40 -1.62              -2.51              -2.98
+2026       1.07       0.50     -0.06 -0.02              -0.80              -1.25
+
+hourly-data cross-check, gross bps/trade to the 15:00 price, n = 1692
+{'o': np.float64(1.3), 'mid': np.float64(-5.2), 'o11': np.float64(-6.7)}
